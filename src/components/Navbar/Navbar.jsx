@@ -2,7 +2,7 @@ import React from 'react'
 import { IoMdMenu } from "react-icons/io";
 import { motion } from "framer-motion"
 
-function Navabr() {
+function Navbar({sidebar , setSidebar}) {
     return (
         <nav className='absolute top-0 left-0 w-full pt-10 p-10 text-white z-40'>
             <div className="container">
@@ -29,6 +29,7 @@ function Navabr() {
                             damping: 10,
                             delay: 0.2
                         }}
+                        onClick={()=> setSidebar(!sidebar)}
                     ><IoMdMenu className='cursor-pointer text-3xl' /></motion.div>
             </div>
         </div>
@@ -36,4 +37,4 @@ function Navabr() {
     )
 }
 
-export default Navabr
+export default Navbar;
